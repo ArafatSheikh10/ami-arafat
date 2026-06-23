@@ -1,0 +1,723 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Aschtelbe Latvia</title>
+    <link rel="icon" type="image/x-icon" href="../fromScratch/assets/img/logo/favicon.png">
+    <link rel="stylesheet" href="assets/vendor/animate/animate.min.css" />
+    <link rel="stylesheet" href="assets/vendor/fontawesome-pro/fontawesome.min.css" />
+    <link rel="stylesheet" href="assets/vendor/bootstrap/bootstrap.min.css" />
+    <link rel="stylesheet" href="assets/vendor/swiper/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="assets/vendor/aos/aos.css" />
+    <link rel="stylesheet" href="assets/vendor/fancybox/fancybox.css" />
+    <link rel="stylesheet" href="style.css?v=20260617-35" />
+  </head>
+  <body class="body-bg">
+    <svg class="schtelbeGlassFilterDefs" aria-hidden="true" focusable="false">
+      <filter
+        id="schtelbeGlassHeaderDomRefraction"
+        x="-16%"
+        y="-220%"
+        width="132%"
+        height="520%"
+        color-interpolation-filters="sRGB"
+      >
+        <feTurbulence
+          type="fractalNoise"
+          baseFrequency="0.014 0.032"
+          numOctaves="3"
+          seed="11"
+          result="schtelbeGlassRefractionNoise"
+        />
+        <feGaussianBlur
+          in="schtelbeGlassRefractionNoise"
+          stdDeviation="1.35"
+          result="schtelbeGlassSoftNoise"
+        />
+        <feDisplacementMap
+          in="SourceGraphic"
+          in2="schtelbeGlassSoftNoise"
+          scale="16"
+          xChannelSelector="R"
+          yChannelSelector="G"
+          result="schtelbeGlassDisplaced"
+        />
+        <feColorMatrix
+          in="schtelbeGlassDisplaced"
+          type="matrix"
+          values="1.12 0 0 0 0.02 0 1.1 0 0 0.02 0 0 1.2 0 0.03 0 0 0 1 0"
+        />
+      </filter>
+    </svg>
+
+    <header class="schtelbeGlassSiteHeader single-case-study-header">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-md-4 col-6">
+            <div class="schtelbeGlasslogo single-header">
+              <a href="index.html"><img src="assets/img/logo/logo.png" alt="logo"></a>
+            </div>
+          </div>
+          <div class="col-md-8 col-6">
+            <div class="d-flex align-item-center justify-content-end gap-5">
+              <nav class="schtelbeGlassMainNav" aria-label="Primary navigation">
+                <a href="#">Services</a>
+                <a href="#">How we work</a>
+                <a href="#" data-bs-toggle="modal" data-bs-target="#exampleModal">
+                  Case studies <span><i class="fa-solid fa-angle-down"></i></span>
+                </a>
+                                
+                <div class="modal dropdown-modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                  <div class="modal-dialog">
+                    <div class="modal-content">
+                      <div class="modal-header">
+                        <div class="schtelbeGlasslogo">
+                          <a href="index.html"><img src="assets/img/logo/logo-2.png" alt="logo 2"></a>
+                        </div>
+                        <button type="button" class="dropdown-close" data-bs-dismiss="modal" aria-label="Close">back</button>
+                      </div>
+                      <div class="modal-body">
+                        <div class="d-flex flex-column gap-2">
+                          <a class="nav-link" href="#" data-bs-toggle="modal" data-bs-target="#examplesubModal">Logistics</a>
+                          <a class="nav-link" href="#" data-bs-toggle="modal" data-bs-target="#examplesubModal">AppLine</a>
+                          <a class="nav-link" href="#" data-bs-toggle="modal" data-bs-target="#examplesubModal">Call center</a>
+                          <a class="nav-link" href="#" data-bs-toggle="modal" data-bs-target="#examplesubModal">Production</a>
+                          <a class="nav-link" href="#" data-bs-toggle="modal" data-bs-target="#examplesubModal">Decathlon Latvia</a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </nav>
+              <div class="theme-btn">
+                <a href="javascript:void(0)"> Contact Us </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="modal dropdown-sub-modal fade" id="examplesubModal" tabindex="-1" aria-labelledby="examplesubModalLabe" aria-hidden="true">
+            <div class="modal-dialog">
+              <div class="modal-content">
+                <div class="modal-body">
+                  <div class="sub-dropdown">
+                    <div class="info-wraper">
+                      <a class="info-box" href="#">
+                        <img src="assets/img/icon/icon-18.svg" alt="icon 18">
+                        <div>
+                          <h5>Logistics</h5>
+                          <p>A Smarter Way to Track and Manage</p>
+                        </div>
+                      </a>
+                      <a class="info-box" href="#">
+                        <img src="assets/img/icon/icon-19.svg" alt="icon 19">
+                        <div>
+                          <h5>AppLine</h5>
+                          <p>Smart Calorie & Health Tracker</p>
+                        </div>
+                      </a>
+                      <a class="info-box" href="#">
+                        <img src="assets/img/icon/icon-20.svg" alt="icon 20">
+                        <div>
+                          <h5>Call center</h5>
+                          <p>Al Shift management tool</p>
+                        </div>
+                      </a>
+                      <a class="info-box" href="#">
+                        <img src="assets/img/icon/icon-21.svg" alt="icon 21">
+                        <div>
+                          <h5>Production</h5>
+                          <p>Visibility Improvement of Production Stages</p>
+                        </div>
+                      </a>
+                      <a class="info-box" href="#">
+                        <img src="assets/img/icon/icon-22.svg" alt="icon 22">
+                        <div>
+                          <h5>Decathlon Latvia</h5>
+                          <p>Picking module development during COVID</p>
+                        </div>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="schtelbeGlassPageContent" aria-label="Page sections">
+
+
+    <section class="single-case-study-hero latvia-hero">
+      <div class="container position-relative">
+        <div class="row">
+          <div class="col-12">
+            <div class="hero-content">
+
+              <h1 class="title-slide">Picking Module for Decathlon Latvia</h1>
+      
+              <div class="text slide-5 mt-2 px-md-5 px-0">
+                <p>
+                  Unified logistics platform for tracking, communication,
+                  auto-container registration and car management.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="case-study-card-tags">
+          <a href="#"><span><img src="assets/img/icon/icon-10.svg" alt="icon 10"></span>Fullfilment</a>
+          <a href="#"><span><img src="assets/img/icon/icon-15.svg" alt="icon 15"></span>IOT</a>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="about-section single-case-study-about">
+      <div class="container">
+        <div class="row justify-content-between">
+          <div class="col-xl-5 order-2 order-xl-1">
+            <div class="about-content">
+              <p class="slide-2 mb-4">About project</p>
+              <h2 class="slide-3 mt-5">
+                Contact.
+              </h2>
+              <p class="slide-4 about-content-text">Faced with increasing demand and operational issues that became especially acute during the COVID-19 pandemic, Decathlon Latvia, in partnership with Zen IS, developed and implemented an innovative customizable order picking module for the E-commerce platform. <br> <br> 
+                This solution has enabled automation, optimization and centralization of the order fulfillment process, which has improved performance indicators including turnover and conversion, increased customer and team satisfaction, and reduced operating costs.</p>
+            </div>
+          </div>
+          <div class="col-xl-6 order-1 order-xl-2">
+            <div class="about-counting">
+              <div class="item parallax-card grow-2">
+                <div class="item-bg">
+                  <svg
+                    width="295"
+                    height="249"
+                    viewBox="0 0 295 249"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <rect
+                      x="5.51172"
+                      y="5.5"
+                      width="283.12"
+                      height="240"
+                      rx="17.5"
+                      fill="black"
+                      fill-opacity="0.13"
+                    />
+                    <rect
+                      x="5.51172"
+                      y="5.5"
+                      width="283.12"
+                      height="240"
+                      rx="17.5"
+                      stroke="white"
+                      stroke-width="5"
+                    />
+                    <g filter="url(#filter0_i_80_2937)">
+                      <rect
+                        width="294.143"
+                        height="249"
+                        rx="20"
+                        fill="black"
+                        fill-opacity="0.13"
+                      />
+                    </g>
+                    <rect
+                      x="3.01172"
+                      y="3"
+                      width="288.12"
+                      height="243"
+                      rx="20"
+                      fill="black"
+                      fill-opacity="0.13"
+                    />
+                    <rect
+                      x="3"
+                      y="3"
+                      width="288"
+                      height="243"
+                      rx="20"
+                      fill="black"
+                      fill-opacity="0.13"
+                    />
+                    <defs>
+                      <filter
+                        id="filter0_i_80_2937"
+                        x="0"
+                        y="0"
+                        width="294.143"
+                        height="262.5"
+                        filterUnits="userSpaceOnUse"
+                        color-interpolation-filters="sRGB"
+                      >
+                        <feFlood
+                          flood-opacity="0"
+                          result="BackgroundImageFix"
+                        />
+                        <feBlend
+                          mode="normal"
+                          in="SourceGraphic"
+                          in2="BackgroundImageFix"
+                          result="shape"
+                        />
+                        <feColorMatrix
+                          in="SourceAlpha"
+                          type="matrix"
+                          values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"
+                          result="hardAlpha"
+                        />
+                        <feOffset dy="38" />
+                        <feGaussianBlur stdDeviation="6.75" />
+                        <feComposite
+                          in2="hardAlpha"
+                          operator="arithmetic"
+                          k2="-1"
+                          k3="1"
+                        />
+                        <feColorMatrix
+                          type="matrix"
+                          values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.21 0"
+                        />
+                        <feBlend
+                          mode="normal"
+                          in2="shape"
+                          result="effect1_innerShadow_80_2937"
+                        />
+                      </filter>
+                    </defs>
+                  </svg>
+                </div>
+                <h3 class="about-big-text">Project <br> Name</h3>
+                <p>
+                  Warehouse, E-commerce, order fulfillment 
+                </p>
+              </div>
+              <div class="item parallax-card grow-3 last">
+                <div class="item-bg">
+                  <svg
+                    width="295"
+                    height="249"
+                    viewBox="0 0 295 249"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <rect
+                      x="5.51172"
+                      y="5.5"
+                      width="283.12"
+                      height="240"
+                      rx="17.5"
+                      fill="black"
+                      fill-opacity="0.13"
+                    />
+                    <rect
+                      x="5.51172"
+                      y="5.5"
+                      width="283.12"
+                      height="240"
+                      rx="17.5"
+                      stroke="white"
+                      stroke-width="5"
+                    />
+                    <g filter="url(#filter0_i_80_2937)">
+                      <rect
+                        width="294.143"
+                        height="249"
+                        rx="20"
+                        fill="black"
+                        fill-opacity="0.13"
+                      />
+                    </g>
+                    <rect
+                      x="3.01172"
+                      y="3"
+                      width="288.12"
+                      height="243"
+                      rx="20"
+                      fill="black"
+                      fill-opacity="0.13"
+                    />
+                    <rect
+                      x="3"
+                      y="3"
+                      width="288"
+                      height="243"
+                      rx="20"
+                      fill="black"
+                      fill-opacity="0.13"
+                    />
+                    <defs>
+                      <filter
+                        id="filter0_i_80_2937"
+                        x="0"
+                        y="0"
+                        width="294.143"
+                        height="262.5"
+                        filterUnits="userSpaceOnUse"
+                        color-interpolation-filters="sRGB"
+                      >
+                        <feFlood
+                          flood-opacity="0"
+                          result="BackgroundImageFix"
+                        />
+                        <feBlend
+                          mode="normal"
+                          in="SourceGraphic"
+                          in2="BackgroundImageFix"
+                          result="shape"
+                        />
+                        <feColorMatrix
+                          in="SourceAlpha"
+                          type="matrix"
+                          values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"
+                          result="hardAlpha"
+                        />
+                        <feOffset dy="38" />
+                        <feGaussianBlur stdDeviation="6.75" />
+                        <feComposite
+                          in2="hardAlpha"
+                          operator="arithmetic"
+                          k2="-1"
+                          k3="1"
+                        />
+                        <feColorMatrix
+                          type="matrix"
+                          values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.21 0"
+                        />
+                        <feBlend
+                          mode="normal"
+                          in2="shape"
+                          result="effect1_innerShadow_80_2937"
+                        />
+                      </filter>
+                    </defs>
+                  </svg>
+                </div>
+                <h3 class="about-big-text">Project <br> Area</h3>
+                <p>Zenis.digital </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="solution-area">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-6">
+            <div class="solution-left solution-box">
+              <span class="solution-caption slide-2 mb-3 mb-md-5 d-inline-block">From Challenges to Solutions</span>
+              <div>
+                <h2 class="slide-3">Project Journey</h2>
+                <p>The planned increase in the workload in the online sector, which escalated especially during the quarantine measures, revealed a significant lag in the manual order fulfillment technology of Decathlon Latvia. Recognizing the need for modernization, the management of Decathlon Latvia decided to implement a more efficient technology. The digitalization and integration of this solution was successfully carried out by Zen IS. The main goal of the project was to maintain high standards of customer service and support employee morale, including in the unprecedented situation associated with the pandemic. <br> <br>
+                  On the part of Decathlon Latvia, the task definition, coordination and joint development of solution algorithms, implementation, as well as control and overall coordination of the project were carried out by Alex Schtelbe with the support of the regional management and the E-commerce team.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="solution-right solution-box">
+              <div class="solution-image">
+                <img src="assets/img/thumbs/latvia-solution.png" alt="latvia solution">
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="solution-left solution-box">
+              <h4 class="slide-3">Problem Definition</h4>
+              <ul>
+                <li>Modernization and digitalization of manual order preparation at Decathlon Latvia</li>
+                <li>Modernization and digitalization of manual order preparation at Decathlon Latvia</li>
+                <li>Development and implementation of technology for splitting orders into individual items for picking by departments</li>
+                <li>Optimization of control and coordination of work between departments to avoid delays and errors in order formation;
+                  Reduction and rationalization of the workload of employees (especially during peak periods)</li>
+                <li>Organization and implementation of process monitoring for transparency and control of the order status in real time</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="solution-right solution-box">
+              <h4 class="slide-3">Methodology</h4>
+              <p>Adopting a user-centered design approach, Zen IS worked closely with Alex Schtelbe and his team to implement best practices in order fulfillment and UX/UI design to ensure ease of use for Decathlon employees. Agile development methodologies facilitated iterative progress and continuous feedback. <br> <br>
+                The picking module was developed on the PrestaShop platform, ensuring seamless integration and robust functionality.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="objectives-area">
+      <div class="container">
+        <div class="row">
+          <div class="col-12">
+            <div class="objectives-banner">
+              <img src="assets/img/thumbs/case-study-5.png" alt="case study 5">
+            </div>
+          </div>
+          <div class="col-12">
+            <h2 class="objectives-title">Goals</h2>
+          </div>
+          <div class="col-lg-6">
+            <div class="objectives-list">
+              <ul>
+                <li>Automation of order splitting: Develop a system for splitting orders into individual items assigned to the appropriate departments</li>
+                <li>Optimization of the picking process: Empowering employees to efficiently pick items from their assigned departments</li>
+                <li>Centralization of packaging: Consolidation of picked items in one place for final packing and shipping</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="objectives-list">
+              <ul>
+                <li>Improvement of accuracy: Implementation of scanning and verification to minimize errors in order fulfillment</li>
+                <li>Improvement of transparency: Provide real-time monitoring and tracking of the order fulfillment process</li>
+                <li>Improvement of job satisfaction: Reduce manual work and simplify the order fulfillment process for employees</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+
+    <section class="features-area">
+      <div class="features-shape features-shape-1"> 
+        <img src="assets/img/shape/shape-6.png" alt="shape 6">
+      </div>
+      <div class="features-shape features-shape-2"> 
+        <img src="assets/img/shape/shape-6.png" alt="shape 6">
+      </div>
+      <div class="container">
+        <div class="row gy-4">
+          <div class="col-12">
+            <div class="features-title">
+              <span class="features-caption d-inline-block mb-3">Lorem ipsum</span>
+              <h2>Features and Capabilities</h2>
+            </div>
+          </div>
+          <div class="col-xl-4 col-6">
+            <div class="features-card">
+              <h3>Driver Level:</h3>
+              <ul>
+                <li>Order Splitting:: Automatically splits orders into individual items that are assigned to the appropriate departments;</li>
+                <li>Individual Picking: Allows employees in each department to efficiently and independently pick items</li>
+                <li>Centralized Packing: Consolidates selected items in one location for final packing and shipping</li>
+                <li>Label Printing: Creates accurate shipping labels, reducing labeling errors</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-xl-4 col-6">
+            <div class="features-card">
+              <h3>Administration Level:</h3>
+              <ul>
+                <li>Product Scanning: Implements scanning of selected items to ensure accuracy and inventory tracking</li>
+                <li>Process Monitoring: Provides real-time visibility into order fulfillment status for enhanced process transparency</li>
+                <li>PrestaShop Integration: Seamlessly integrates with the E-commerce platform for synchronized order management</li>
+                <li>User-friendly interface: Designed with intuitive UX/UI principles to make it easy for Decathlon employees to use</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-xl-4 col-6">
+            <div class="features-card">
+              <h3>Administration Level:</h3>
+              <ul>
+                <li> <div class="d-flex align-items-center justify-content-between"><span>Order preparation time:</span> <span><b>60h → 2h</b></span></div> </li>
+                <li> <div class="d-flex align-items-center justify-content-between"><span>Turnover:</span> <span> increase</span></div> </li>
+                <li> <div class="d-flex align-items-center justify-content-between"><span>Conversion rate:</span> <span> increase</span></div> </li>
+                <li> <div class="d-flex align-items-center justify-content-between"><span>Team satisfaction:</span> <span> increase</span></div> </li>
+                <li> <div class="d-flex align-items-center justify-content-between"><span>Costs:</span> <span> decrease</span></div> </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="conclusion-area">
+      <div class="container">
+        <div class="row gy-5">
+          <div class="col-lg-6">
+            <div class="conclusion-left">
+              <span class="conclusion-caption d-inline-block mb-4 md-md-5">Lorem ipsum</span>
+              <h2>Conclusion</h2>
+              <p>The implementation of the Picking module has significantly improved Decathlon Latvia's order fulfillment process. The module has reduced order preparation time, increased turnover and conversion rates, increased team satisfaction and reduced operating costs. <br> <br>
+                This successful partnership has provided a scalable foundation for future developments, enabling Decathlon to effectively manage periods of high demand.
+              </p>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="contact-box">
+              <h2>Contact us</h2>
+              <p>We value our relationships with our clients and partners. If you have any questions, need advice, or would like to learn more about our services, please contact us—we’ll get back to you as soon as possible.</p>
+              <div class="theme-btn">
+                <a href="javascript:void(0)"> Contact Us </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+
+
+    <section class="experts-section">
+      <div class="experts-container">
+        <h2 class="experts-title title-slide">
+          Other case studies
+        </h2>
+
+        <div class="experts-grid case-experts-grid">
+          <div class="expert-card study-expert-card grow-1">
+            <div class="case-study-card-tags">
+              <a href="#"><span><img src="assets/img/icon/icon-12.svg" alt="icon 10"></span>Swift</a>
+              <a href="#"><span><img src="assets/img/icon/icon-13.svg" alt="icon 11"></span>Wellness</a>
+            </div>
+            <div class="expert-card__info">
+              <h4>AppLine</h4>
+            </div>
+          </div>
+          <div class="expert-card study-expert-card grow-1">
+            <div class="case-study-card-tags">
+              <a href="#"><span><img src="assets/img/icon/icon-10.svg" alt="icon 10"></span>Flutter</a>
+              <a href="#"><span><img src="assets/img/icon/icon-14.svg" alt="icon 14"></span>Schedule</a>
+            </div>
+            <div class="expert-card__info">
+              <h4>AI Shift management tool</h4>
+            </div>
+          </div>
+          <div class="expert-card study-expert-card grow-1">
+            <div class="case-study-card-tags">
+              <a href="#"><span><img src="assets/img/icon/icon-15.svg" alt="icon 15"></span>IOT</a>
+              <a href="#"><span><img src="assets/img/icon/icon-16.svg" alt="icon 16"></span>Industrial </a>
+            </div>
+            <div class="expert-card__info">
+              <h4>Production Monitoring</h4>
+            </div>
+          </div>
+          <div class="expert-card study-expert-card grow-1">
+            <div class="case-study-card-tags">
+              <a href="#"><span><img src="assets/img/icon/icon-10.svg" alt="icon 10"></span>Fullfilment</a>
+              <a href="#"><span><img src="assets/img/icon/icon-15.svg" alt="icon 15"></span>IOT</a>
+            </div>
+            <div class="expert-card__info">
+              <h4>Decathlon Picking Module</h4>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="experts-shape"></div>
+    </section>
+
+
+   
+    <footer id="schtelbeGlassContacts" class="footer-section">
+      <div class="footer-shape">
+        <img src="assets/img/shape/shape-3.png" alt="shape" />
+      </div>
+      <div class="container">
+        <div class="row">
+          <div class="col-xl-12 text-end">
+            <div class="footer-btn grow-2">
+              <a href="javascript:void(0)" class="glass-btn"> We are represented in </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom blur-fade">
+        <div class="container">
+          <div class="row">
+            <div class="col-xl-6">
+              <div class="footer-widget-about">
+                <div class="f-logo">
+                  <a href="javascript:void(0)"
+                    ><img src="assets/img/logo/logo-2.png" alt="logo"
+                  /></a>
+                </div>
+                <p>Thinking about a new project or initiative?</p>
+                <a href="javascript:void(0)" class="fw-button"> Contact Us </a>
+              </div>
+            </div>
+            <div class="col-xl-3">
+              <div class="footer-widget-menu">
+                <h3>Case studies</h3>
+                <ul>
+                  <li>
+                    <a href="javascript:void(0)">
+                      Transforming Logistics: A Smarter Way to Track and Manage
+                    </a>
+                  </li>
+                  <li>
+                    <a href="javascript:void(0)"> AppLine: Smart Calorie & Health Tracker </a>
+                  </li>
+                  <li>
+                    <a href="javascript:void(0)"> AI Shift management tool </a>
+                  </li>
+                  <li>
+                    <a href="javascript:void(0)"> Production Stages Visibility Improvement </a>
+                  </li>
+                  <li>
+                    <a href="javascript:void(0)"> Picking Module for Decathlon Latvia </a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <div class="col-xl-3">
+              <div class="footer-widget-content">
+                <h3>Contact</h3>
+                <p><b>Phone:</b> +371 223 46 114</p>
+                <p><b>Email:</b> info@schtelbe.com</p>
+              </div>
+              <div class="footer-widget-content">
+                <h3>Locate us</h3>
+                <p>Latvia, Riga, Grostonas iela 19 - 1, LV-1013</p>
+              </div>
+              <div class="footer-widget-content">
+                <h3>Locate us</h3>
+                <p>
+                  <a href="javascript:void(0)">Cookie Policy</a> <br />
+                  <a href="javascript:void(0)">Privacy Policy</a><br />
+                  <a href="javascript:void(0)">Terms and Condtions</a>
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="row">
+            <div class="col-xl-12">
+              <div class="footer-copyright">
+                © Copyright 2026 | Schtelbe Technologies | All Rights Reserved
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+    <script src="https://unpkg.com/split-type"></script>
+    <script src="assets/vendor/jquery/jquery.min.js"></script>
+    <script src="assets/vendor/popper/popper.min.js"></script>
+    <script src="assets/vendor/bootstrap/bootstrap.min.js"></script>
+    <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+    <script src="assets/vendor/aos/aos.js"></script>
+    <script src="assets/vendor/fancybox/fancybox.umd.js"></script>
+    <script src="js.js"></script>
+    <script src="schtelbe-step-card-glass.js?v=20260616-1"></script>
+    <script src="schtelbe-footer-glass.js?v=20260617-25"></script>
+    <script src="schtelbe-about-card-glass.js?v=20260616-11"></script>
+    <script src="schtelbe-hero-glass.js?v=20260617-31"></script>
+  </body>
+</html>
